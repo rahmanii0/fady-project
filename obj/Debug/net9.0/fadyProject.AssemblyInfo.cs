@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fadyProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10d0712f1f4446dfb6eb3fe569b2f9be3b3d8255")]
 [assembly: System.Reflection.AssemblyProductAttribute("fadyProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fadyProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
